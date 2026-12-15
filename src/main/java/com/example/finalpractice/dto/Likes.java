@@ -7,7 +7,7 @@ import java.time.LocalDateTime;
 
 @Data
 public class Likes {
-    private int userId;
-    private int postId;
+    private long userId;
+    private long postId;
     private LocalDateTime likeDate;
 }

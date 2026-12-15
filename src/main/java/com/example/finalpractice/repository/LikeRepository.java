@@ -11,6 +11,6 @@ public class LikeRepository {
     public LikeRepository(LikeMapper likeMapper) { this.likeMapper = likeMapper; }
 
     public void insertLike(Likes likes){
-        likeMapper.insertLike(likes);
+        likeMapper.insertLike(likes.getUserId(),likes.getPostId());
     }
 }
