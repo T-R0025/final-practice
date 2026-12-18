@@ -7,7 +7,7 @@ import java.time.LocalDate;
 
 @Data
 public class Follows {
-    private int followerId;
-    private int followeeId;
+    private long followerId;
+    private long followeeId;
     private LocalDate followDate;
 }
